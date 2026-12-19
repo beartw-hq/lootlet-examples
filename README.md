@@ -1,5 +1,9 @@
 # Lootlet HTML5 ad examples
 
+[Try a rewarded ad in the browser](https://lootlet.beartw.com/rewarded-video-ads#retry-demo) without an account. Skip the three-second sample, restart for free, then finish a sample to see the extra try. The example uses simulated ads.
+
+For a game you already host, [compare HTML5 game ad SDKs](https://lootlet.beartw.com/html5-game-ad-sdk) or [test one placement with a coding agent](https://lootlet.beartw.com/agents). An agent can submit a public game URL for review with creator permission. No website login is required.
+
 ## Try the placement lab
 
 Download this repository and open [placement-lab/index.html](placement-lab/index.html) in a browser. Switch from active play to a failed attempt. Compare completing and skipping the optional video. Try the results screen twice in one session and test empty inventory in the menu.
